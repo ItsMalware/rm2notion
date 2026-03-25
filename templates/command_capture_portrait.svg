@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1404" height="1872" viewBox="0 0 1404 1872">
+  <defs>
+    <style>
+      text { font-family: 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1404" height="1872" fill="#ffffff"/>
+
+  <!-- ============================================ -->
+  <!-- TOP BAR: Title area                          -->
+  <!-- ============================================ -->
+
+  <!-- Top accent bar -->
+  <rect x="60" y="44" width="1284" height="4" fill="#1a1a1a" rx="2"/>
+
+  <!-- TITLE label -->
+  <text x="72" y="100" font-size="30" fill="#1a1a1a" font-weight="700" letter-spacing="4">TITLE</text>
+
+  <!-- Title writing line -->
+  <line x1="72" y1="148" x2="1332" y2="148" stroke="#999999" stroke-width="1.5"/>
+
+  <!-- ============================================ -->
+  <!-- TYPE SELECTOR ROW                            -->
+  <!-- ============================================ -->
+
+  <rect x="60" y="170" width="1284" height="1.5" fill="#cccccc"/>
+
+  <!-- TYPE label -->
+  <text x="72" y="214" font-size="26" fill="#1a1a1a" font-weight="700" letter-spacing="3">TYPE</text>
+
+  <!-- Checkbox: DAILY -->
+  <rect x="192" y="192" width="28" height="28" rx="5" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="230" y="216" font-size="24" fill="#1a1a1a" font-weight="600">DAILY</text>
+
+  <!-- Checkbox: IDEA -->
+  <rect x="376" y="192" width="28" height="28" rx="5" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="414" y="216" font-size="24" fill="#1a1a1a" font-weight="600">IDEA</text>
+
+  <!-- Checkbox: MEETING -->
+  <rect x="530" y="192" width="28" height="28" rx="5" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="568" y="216" font-size="24" fill="#1a1a1a" font-weight="600">MEETING</text>
+
+  <!-- Checkbox: TASK -->
+  <rect x="740" y="192" width="28" height="28" rx="5" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="778" y="216" font-size="24" fill="#1a1a1a" font-weight="600">TASK</text>
+
+  <!-- Checkbox: AGENT (bolder — routes to Agent Inbox) -->
+  <rect x="900" y="188" width="32" height="32" rx="5" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+  <text x="944" y="218" font-size="26" fill="#1a1a1a" font-weight="800" letter-spacing="1">AGENT</text>
+
+  <!-- ============================================ -->
+  <!-- PRIORITY ROW                                 -->
+  <!-- ============================================ -->
+
+  <rect x="60" y="236" width="1284" height="1.5" fill="#cccccc"/>
+
+  <!-- PRI label -->
+  <text x="72" y="280" font-size="26" fill="#1a1a1a" font-weight="700" letter-spacing="3">PRI</text>
+
+  <!-- Priority circles -->
+  <circle cx="168" cy="268" r="14" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="192" y="276" font-size="22" fill="#1a1a1a" font-weight="500">LOW</text>
+
+  <circle cx="312" cy="268" r="14" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="336" y="276" font-size="22" fill="#1a1a1a" font-weight="500">MED</text>
+
+  <circle cx="456" cy="268" r="14" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="480" y="276" font-size="22" fill="#1a1a1a" font-weight="500">HIGH</text>
+
+  <circle cx="612" cy="268" r="14" fill="none" stroke="#333333" stroke-width="2"/>
+  <text x="636" y="276" font-size="22" fill="#1a1a1a" font-weight="500">URGENT</text>
+
+  <!-- BIZ label + write-in line -->
+  <text x="840" y="280" font-size="26" fill="#1a1a1a" font-weight="700" letter-spacing="3">BIZ</text>
+  <line x1="900" y1="280" x2="1332" y2="280" stroke="#999999" stroke-width="1.5"/>
+
+  <!-- ============================================ -->
+  <!-- MAIN NOTES AREA (lined)                      -->
+  <!-- ============================================ -->
+
+  <rect x="60" y="300" width="1284" height="3" fill="#1a1a1a" rx="1.5"/>
+
+  <!-- Left margin line -->
+  <line x1="112" y1="300" x2="112" y2="1790" stroke="#ddd8d0" stroke-width="1.5"/>
+
+  <!-- Ruled lines (40px apart) -->
+  <line x1="72" y1="348" x2="1332" y2="348" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="388" x2="1332" y2="388" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="428" x2="1332" y2="428" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="468" x2="1332" y2="468" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="508" x2="1332" y2="508" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="548" x2="1332" y2="548" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="588" x2="1332" y2="588" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="628" x2="1332" y2="628" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="668" x2="1332" y2="668" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="708" x2="1332" y2="708" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="748" x2="1332" y2="748" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="788" x2="1332" y2="788" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="828" x2="1332" y2="828" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="868" x2="1332" y2="868" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="908" x2="1332" y2="908" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="948" x2="1332" y2="948" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="988" x2="1332" y2="988" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1028" x2="1332" y2="1028" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1068" x2="1332" y2="1068" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1108" x2="1332" y2="1108" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1148" x2="1332" y2="1148" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1188" x2="1332" y2="1188" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1228" x2="1332" y2="1228" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1268" x2="1332" y2="1268" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1308" x2="1332" y2="1308" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1348" x2="1332" y2="1348" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1388" x2="1332" y2="1388" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1428" x2="1332" y2="1428" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1468" x2="1332" y2="1468" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1508" x2="1332" y2="1508" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1548" x2="1332" y2="1548" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1588" x2="1332" y2="1588" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1628" x2="1332" y2="1628" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1668" x2="1332" y2="1668" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1708" x2="1332" y2="1708" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1748" x2="1332" y2="1748" stroke="#cccccc" stroke-width="1"/>
+  <line x1="72" y1="1788" x2="1332" y2="1788" stroke="#cccccc" stroke-width="1"/>
+
+  <!-- ============================================ -->
+  <!-- BOTTOM: Action items                         -->
+  <!-- ============================================ -->
+
+  <rect x="60" y="1804" width="1284" height="3" fill="#1a1a1a" rx="1.5"/>
+
+  <text x="72" y="1844" font-size="24" fill="#1a1a1a" font-weight="700" letter-spacing="3">ACTION ITEMS</text>
+
+  <rect x="72" y="1854" width="22" height="22" rx="4" fill="none" stroke="#444444" stroke-width="2"/>
+  <line x1="104" y1="1869" x2="630" y2="1869" stroke="#cccccc" stroke-width="1"/>
+
+  <rect x="700" y="1854" width="22" height="22" rx="4" fill="none" stroke="#444444" stroke-width="2"/>
+  <line x1="732" y1="1869" x2="1332" y2="1869" stroke="#cccccc" stroke-width="1"/>
+
+  <text x="1248" y="1868" font-size="14" fill="#bbbbbb" letter-spacing="1">rm2notion</text>
+
+</svg>

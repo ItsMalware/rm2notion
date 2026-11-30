@@ -25,6 +25,7 @@ rm2notion runs as a lightweight daemon directly on your reMarkable 2 tablet. Eve
 ## Requirements
 
 - reMarkable 2 tablet (firmware 3.x tested)
+- Python 3 on the tablet (`opkg install python3 python3-light`) — no third-party packages, stdlib only
 - SSH access enabled on the tablet (Settings → Help → Copyrights and licenses → Enable SSH at bottom)
 - A Notion account with an internal integration token
 - A Notion database configured with the expected schema (see below)
@@ -293,6 +294,20 @@ This script rebuilds the `/opt` symlink, reinstalls the systemd service, and re-
 
 ---
 
+## Compatibility notes
+
+Two pins in this project are deliberate. Please don't "modernise" them without testing on a device.
+
+**Notion API version is pinned to `2022-06-28`** (`rm2notion.py`, `API_VERSION`). Notion honours old API versions indefinitely, and the `2025-09-03` version restructured databases into data sources — bumping the header without rewriting the database calls will break syncing. The pin is the stable choice, not neglect.
+
+**The `.rm` parser accepts `.lines` version 5 and 6 only** (`rm2notion.py`, around line 320). reMarkable ships new stroke-format versions with major firmware releases, so a future firmware can produce files this parser rejects. If pages stop syncing after an update, this is the first thing to check — the version string is in the first 80 bytes of each `.rm` file:
+
+```bash
+head -c 80 /home/root/.local/share/remarkable/xochitl/<uuid>/<page>.rm
+```
+
+---
+
 ## Troubleshooting
 
 **"No notebooks found matching sync_notebooks"**
@@ -344,7 +359,7 @@ rm2notion/
 
 ## License
 
-MIT — do whatever you want with it.
+MIT — do whatever you want with it. See [LICENSE](LICENSE) for the full text.
 
 ---
 
